@@ -9,7 +9,7 @@ measurement so you can see whether the change was worth anything.
 
 It is a widget, so it runs on the radio. Nothing to install on a computer.
 
-![EdgeTX 2.11+](https://img.shields.io/badge/EdgeTX-2.11%2B-blue) ![tests](https://github.com/gcholdingscorporation/zelionpref/actions/workflows/tests.yml/badge.svg)
+![EdgeTX 2.11+](https://img.shields.io/badge/EdgeTX-2.11%2B-blue) ![tests](https://github.com/gcholdingscorporation/zelionperf/actions/workflows/tests.yml/badge.svg)
 
 ## Install
 
